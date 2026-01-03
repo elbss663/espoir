@@ -1,0 +1,1 @@
+const users = JSON.parse(localStorage.getItem('users')) || []; users.forEach(u => u.orders = []); localStorage.setItem('users', JSON.stringify(users)); localStorage.removeItem('currentUser'); console.log('Orders reset');
